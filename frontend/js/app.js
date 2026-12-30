@@ -159,7 +159,7 @@ async function navigate(view, skipHistory = false) {
   if (view === 'nursing') return renderTaskList(root, ctx, 'nursing');
   if (view === 'escalations') return renderEscalations(root, ctx);
   if (view === 'predictive') return renderPredictions(root);
-  if (view === 'rag') return renderRag(root);
+  if (view === 'rag') return renderRag(root, ctx);
   if (view === 'healthcare') return renderDomainModule(root, 'healthcare', 'Healthcare Intelligence', 'Supports documentation across general, lab, pharmacy, cardio, derma, ortho & nutrition. Does not diagnose.', ctx);
   if (view === 'agriculture') return renderDomainModule(root, 'agriculture', 'Agriculture Intelligence', 'Tracks crop observations and escalates suspected disease or chemical treatment requests to agricultural experts.', ctx);
   if (view === 'veterinary') return renderDomainModule(root, 'veterinary', 'Veterinary Intelligence', 'Tracks animal profiles and calendar-based vaccination/deworming reminders. Clinical diagnosis requires a licensed vet.', ctx);

@@ -191,9 +191,15 @@ export function openVoiceAssistant(hooks = {}) {
     'Voice Assistant — 11 Indian Languages',
     `
       <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
-        <select id="gv-lang" class="form-select form-select-sm" style="width:210px">
-          ${INDIAN_LANGUAGES.map(l => `<option value="${l.code}">${l.label}</option>`).join('')}
-        </select>
+        <div class="d-flex gap-2">
+          <select id="gv-lang" class="form-select form-select-sm" style="width:190px">
+            ${INDIAN_LANGUAGES.map(l => `<option value="${l.code}">${l.label}</option>`).join('')}
+          </select>
+          <select id="gv-task" class="form-select form-select-sm" style="width:155px" title="Whisper audio upload mode">
+            <option value="transcribe">Transcribe</option>
+            <option value="translate">Translate → EN</option>
+          </select>
+        </div>
         <div id="gv-status" class="small fw-semibold text-muted"><i class="bi bi-mic me-1"></i>Ready — tap the mic and speak</div>
       </div>
 
@@ -316,6 +322,7 @@ export function openVoiceAssistant(hooks = {}) {
     fd.append('file', file);
     const langCode = langEl.value || 'en-IN';
     fd.append('language_hint', langCode.split('-')[0]);
+    fd.append('task', document.getElementById('gv-task')?.value || 'transcribe');
     try {
       const r = await fetch('/api/ai/quick-speech', { method: 'POST', body: fd }).then(x => x.json());
       if (!r.ok) throw new Error(r.error || 'ASR failed');

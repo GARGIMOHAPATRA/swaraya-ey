@@ -50,6 +50,7 @@ _SUPPORTED_HINTS = {
 def transcribe_audio(
     file_path: str | Path,
     language_hint: str = "auto",
+    task: str = "transcribe",
     allow_download: bool = False,
 ) -> dict[str, Any]:
     t0 = time.perf_counter()
@@ -101,9 +102,11 @@ def transcribe_audio(
         audio_input: Any = _load_wav_float32_16k(Path(file_path))
         if audio_input is None:
             audio_input = str(file_path)
+        eff_task = "translate" if task == "translate" else "transcribe"
         segments_gen, info = model.transcribe(
             audio_input,
             language=whisper_lang,
+            task=eff_task,
             beam_size=1,
             vad_filter=True,
         )

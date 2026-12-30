@@ -56,8 +56,9 @@ export async function renderEscalations(root, ctx) {
   }));
 }
 
-export async function renderRag(root) {
+export async function renderRag(root, ctx = null) {
   let docsHtml = '';
+  let llmBadge = '';
   try {
     const d = await apiFetch('/api/rag/documents');
     docsHtml = d.documents.map(doc => `
@@ -71,13 +72,26 @@ export async function renderRag(root) {
   } catch (e) {
     docsHtml = `<tr><td colspan="4" class="text-danger small">${escapeHtml(e.message)}</td></tr>`;
   }
+  try {
+    const ls = await apiFetch('/api/llm/status');
+    const info = ls.data?.llm || {};
+    llmBadge = info.connected
+      ? `<span class="badge-soft badge-pass">LLM Connected: ${escapeHtml(info.provider)} (${escapeHtml(info.model || '')})</span>`
+      : `<span class="badge-soft badge-warn">LLM Offline → Safe Grounded Extractive Fallback</span>`;
+  } catch { llmBadge = ''; }
+
+  const isAdmin = (ctx?.user?.roles || []).includes('admin');
 
   root.innerHTML = `
+    <div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
+      <div class="small text-muted">Hybrid <strong>BM25 + TF-IDF (RRF)</strong> domain-isolated retrieval across approved SOPs.</div>
+      <div>${llmBadge}</div>
+    </div>
     <div class="row g-3">
       <div class="col-lg-7">
-        <div class="s-card">
-          <h6 class="fw-bold mb-2"><i class="bi bi-book me-1 text-primary"></i>Domain-Isolated Knowledge Query (RAG)</h6>
-          <p class="tiny text-muted">Strictly searches approved documents within the selected domain using TF-IDF + cosine similarity. Refuses to fabricate answers when no relevant source exists.</p>
+        <div class="s-card mb-3">
+          <h6 class="fw-bold mb-2"><i class="bi bi-book me-1 text-primary"></i>Domain-Isolated Knowledge Query (Hybrid RAG)</h6>
+          <p class="tiny text-muted">Searches only the selected domain. Refuses to fabricate answers or citations when no relevant passage matches.</p>
           <form id="rag-form" class="row g-2">
             <div class="col-md-4">
               <select id="rag-domain" class="form-select form-select-sm">
@@ -94,6 +108,27 @@ export async function renderRag(root) {
           </form>
           <div id="rag-result" class="mt-3"></div>
         </div>
+        ${isAdmin ? `
+        <div class="s-card">
+          <h6 class="fw-bold mb-2"><i class="bi bi-cloud-plus me-1 text-teal"></i>Admin — Add Approved SOP Document</h6>
+          <form id="rag-upload-form" class="small">
+            <div class="row g-2 mb-2">
+              <div class="col-md-5">
+                <select id="rag-up-domain" class="form-select form-select-sm">
+                  <option value="nursing">Nursing</option>
+                  <option value="healthcare">Healthcare</option>
+                  <option value="veterinary">Veterinary</option>
+                  <option value="agriculture">Agriculture</option>
+                </select>
+              </div>
+              <div class="col-md-7">
+                <input id="rag-up-name" class="form-control form-control-sm" placeholder="Filename (e.g., ward_handover_sop.md)" required />
+              </div>
+            </div>
+            <textarea id="rag-up-content" class="form-control form-control-sm mb-2" rows="4" placeholder="Paste approved SOP markdown or plain text..." required></textarea>
+            <button class="btn btn-sm btn-teal"><i class="bi bi-plus-circle me-1"></i>Save &amp; Index into Domain</button>
+          </form>
+        </div>` : `<div class="alert alert-light border tiny">Sign in as <strong>Administrator</strong> to upload new SOP documents into a domain knowledge base.</div>`}
       </div>
       <div class="col-lg-5">
         <div class="s-card">
@@ -106,6 +141,21 @@ export async function renderRag(root) {
       </div>
     </div>
   `;
+  root.querySelector('#rag-upload-form')?.addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    try {
+      const r = await apiFetch('/api/rag/upload', {
+        method: 'POST',
+        body: JSON.stringify({
+          domain: root.querySelector('#rag-up-domain').value,
+          filename: root.querySelector('#rag-up-name').value,
+          content: root.querySelector('#rag-up-content').value,
+        }),
+      });
+      showToast(`Indexed ${r.filename} into ${r.domain} (${r.bytes} bytes).`, 'success');
+      renderRag(root, ctx);
+    } catch (e) { showToast(e.message, 'error'); }
+  });
   root.querySelector('#rag-form').addEventListener('submit', async (ev) => {
     ev.preventDefault();
     const out = root.querySelector('#rag-result');
@@ -118,9 +168,9 @@ export async function renderRag(root) {
       const res = r.result;
       out.innerHTML = `
         <div class="alert ${res.found ? 'alert-light border' : 'alert-warning'} small">
-          <div class="fw-semibold mb-1">${res.found ? 'Grounded Source Retrieval' : 'No Matching Source Found'}</div>
+          <div class="fw-semibold mb-1">${res.found ? 'Grounded Source Retrieval (Hybrid BM25 + TF-IDF)' : 'No Matching Source Found'}</div>
           <div>${escapeHtml(res.answer)}</div>
-          ${res.sources?.length ? `<div class="mt-2 pt-2 border-top tiny">${res.sources.map(s => `<div>• <strong>${escapeHtml(s.source_file)}</strong> (chunk #${s.chunk_index}, score ${s.similarity_score})</div>`).join('')}</div>` : ''}
+          ${res.sources?.length ? `<div class="mt-2 pt-2 border-top tiny">${res.sources.map(s => `<div>• <strong>${escapeHtml(s.source_file)}</strong> (chunk #${s.chunk_index}, TF-IDF ${s.similarity_score}, BM25 ${s.bm25_score ?? '-'})</div>`).join('')}</div>` : ''}
         </div>
       `;
     } catch (e) { out.innerHTML = `<div class="alert alert-danger small">${escapeHtml(e.message)}</div>`; }
@@ -201,8 +251,8 @@ export async function renderDomainModule(root, slug, title, desc, ctx = null) {
   const data = await apiFetch(`/api/domain-records?domain=${encodeURIComponent(slug)}`);
   const imgMap = {
     healthcare: '/assets/domain-healthcare.jpg',
-    veterinary: '/assets/domain-veterinary.svg',
-    agriculture: '/assets/domain-agriculture.svg',
+    veterinary: '/assets/domain-veterinary.jpg',
+    agriculture: '/assets/domain-agriculture.jpg',
   };
   const taskMap = { healthcare: 1, veterinary: 3, agriculture: 4 };
   const imgSrc = imgMap[slug] || '/assets/domain-healthcare.jpg';

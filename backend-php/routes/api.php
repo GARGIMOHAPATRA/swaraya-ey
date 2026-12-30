@@ -108,7 +108,8 @@ if ($path === '/api/ai/quick-speech' && $method === 'POST') {
         json_out(['ok' => false, 'error' => 'Failed to save audio.'], 500);
     }
     $langHint = trim((string)($_POST['language_hint'] ?? 'auto'));
-    $res = $ai->post('/speech/transcribe', ['file_path' => $dest, 'language_hint' => $langHint]);
+    $taskMode = ($_POST['task'] ?? 'transcribe') === 'translate' ? 'translate' : 'transcribe';
+    $res = $ai->post('/speech/transcribe', ['file_path' => $dest, 'language_hint' => $langHint, 'task' => $taskMode]);
     @unlink($dest);
     if (!$res['ok']) {
         json_out(['ok' => false, 'error' => $res['error']], 503);

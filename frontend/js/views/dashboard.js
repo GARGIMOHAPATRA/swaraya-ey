@@ -61,7 +61,7 @@ export async function renderDashboard(root, ctx) {
         </div>
         <div class="col-md-4">
           <div class="domain-card">
-            <img src="/assets/domain-veterinary.svg" alt="Veterinary Care" class="domain-card-img" />
+            <img src="/assets/domain-veterinary.jpg" alt="Veterinary Care" class="domain-card-img" />
             <div class="domain-card-body">
               <div class="d-flex justify-content-between align-items-center mb-1">
                 <span class="fw-bold text-navy">Veterinary Care</span>
@@ -77,7 +77,7 @@ export async function renderDashboard(root, ctx) {
         </div>
         <div class="col-md-4">
           <div class="domain-card">
-            <img src="/assets/domain-agriculture.svg" alt="Plant and Agriculture" class="domain-card-img" />
+            <img src="/assets/domain-agriculture.jpg" alt="Plant and Agriculture" class="domain-card-img" />
             <div class="domain-card-body">
               <div class="d-flex justify-content-between align-items-center mb-1">
                 <span class="fw-bold text-navy">Plant &amp; Agriculture</span>

@@ -47,6 +47,7 @@ def _check_key(x_saarthi_key: str | None) -> None:
 class PathRequest(BaseModel):
     file_path: str
     language_hint: str = "auto"
+    task: str = "transcribe"
     save_preprocessed: bool = False
 
 
@@ -184,7 +185,7 @@ def api_audio_quality(req: PathRequest, x_saarthi_key: str | None = Header(defau
 @app.post("/speech/transcribe")
 def api_transcribe(req: PathRequest, x_saarthi_key: str | None = Header(default=None)):
     _check_key(x_saarthi_key)
-    return transcribe_audio(req.file_path, language_hint=req.language_hint)
+    return transcribe_audio(req.file_path, language_hint=req.language_hint, task=req.task)
 
 
 @app.post("/vision/analyse")
