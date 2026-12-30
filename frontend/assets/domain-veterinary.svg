@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-label="Veterinary Health and Vaccination Illustration">
+  <defs>
+    <linearGradient id="bgv" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14243A"/>
+      <stop offset="100%" stop-color="#1F4A6E"/>
+    </linearGradient>
+    <linearGradient id="tealv" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#16A6A0"/>
+      <stop offset="100%" stop-color="#315EAB"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" fill="url(#bgv)"/>
+  <circle cx="660" cy="80" r="140" fill="#16A6A0" opacity="0.14"/>
+  <circle cx="130" cy="360" r="120" fill="#315EAB" opacity="0.22"/>
+  <rect x="0" y="0" width="800" height="8" fill="#FFE600"/>
+  <!-- Shield Card -->
+  <g transform="translate(110,75)">
+    <rect x="0" y="0" width="230" height="270" rx="18" fill="#FFFFFF" opacity="0.96"/>
+    <path d="M115 36 L175 62 V128 C175 170 148 202 115 218 C82 202 55 170 55 128 V62 Z" fill="url(#tealv)"/>
+    <rect x="103" y="92" width="24" height="68" rx="6" fill="#FFFFFF"/>
+    <rect x="81" y="114" width="68" height="24" rx="6" fill="#FFFFFF"/>
+    <rect x="36" y="232" width="158" height="10" rx="5" fill="#CBD5E1"/>
+    <rect x="60" y="249" width="110" height="8" rx="4" fill="#E2E8F0"/>
+  </g>
+  <!-- Livestock Checklist Card -->
+  <g transform="translate(385,95)">
+    <rect x="0" y="0" width="315" height="230" rx="16" fill="#1C3352" stroke="#315EAB" stroke-width="2"/>
+    <circle cx="48" cy="54" r="20" fill="#16A6A0"/>
+    <path d="M39 54 L46 61 L59 46" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="84" y="42" width="180" height="12" rx="6" fill="#E2E8F0"/>
+    <rect x="84" y="62" width="120" height="8" rx="4" fill="#64748B"/>
+    <circle cx="48" cy="118" r="20" fill="#315EAB"/>
+    <path d="M39 118 L46 125 L59 110" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="84" y="106" width="195" height="12" rx="6" fill="#E2E8F0"/>
+    <rect x="84" y="126" width="145" height="8" rx="4" fill="#64748B"/>
+    <circle cx="48" cy="182" r="20" fill="#FFE600"/>
+    <rect x="45" y="172" width="6" height="13" rx="3" fill="#14243A"/>
+    <circle cx="48" cy="192" r="3.5" fill="#14243A"/>
+    <rect x="84" y="170" width="160" height="12" rx="6" fill="#E2E8F0"/>
+    <rect x="84" y="190" width="100" height="8" rx="4" fill="#64748B"/>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-label="Agriculture Crop Leaf Inspection Illustration">
+  <defs>
+    <linearGradient id="bga" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14243A"/>
+      <stop offset="100%" stop-color="#124E4A"/>
+    </linearGradient>
+    <linearGradient id="leafg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22C55E"/>
+      <stop offset="100%" stop-color="#16A6A0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" fill="url(#bga)"/>
+  <circle cx="670" cy="340" r="150" fill="#22C55E" opacity="0.14"/>
+  <circle cx="160" cy="90" r="130" fill="#16A6A0" opacity="0.16"/>
+  <rect x="0" y="0" width="800" height="8" fill="#FFE600"/>
+  <!-- Leaf + Scan Reticle -->
+  <g transform="translate(120,75)">
+    <rect x="0" y="0" width="260" height="270" rx="18" fill="#FFFFFF" opacity="0.96"/>
+    <path d="M130 48 C195 75 210 155 155 210 C130 232 95 232 78 205 C50 155 72 80 130 48 Z" fill="url(#leafg)"/>
+    <path d="M130 58 C126 120 116 175 100 225" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+    <path d="M122 120 L160 100 M117 156 L156 140 M120 135 L90 120" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" opacity="0.9"/>
+    <!-- Scan corners -->
+    <path d="M40 72 V44 H68 M220 72 V44 H192 M40 198 V226 H68 M220 198 V226 H192" fill="none" stroke="#14243A" stroke-width="4" stroke-linecap="round"/>
+    <line x1="35" y1="138" x2="225" y2="138" stroke="#FFE600" stroke-width="3" stroke-dasharray="8 6"/>
+  </g>
+  <!-- Field Observation Panel -->
+  <g transform="translate(425,95)">
+    <rect x="0" y="0" width="280" height="230" rx="16" fill="#173847" stroke="#16A6A0" stroke-width="2"/>
+    <rect x="28" y="34" width="120" height="12" rx="6" fill="#FFE600"/>
+    <rect x="28" y="64" width="220" height="10" rx="5" fill="#CBD5E1"/>
+    <rect x="28" y="84" width="175" height="10" rx="5" fill="#94A3B8"/>
+    <rect x="28" y="118" width="66" height="72" rx="10" fill="#22C55E" opacity="0.85"/>
+    <rect x="108" y="142" width="66" height="48" rx="10" fill="#16A6A0" opacity="0.9"/>
+    <rect x="188" y="106" width="64" height="84" rx="10" fill="#315EAB"/>
+  </g>
+</svg>

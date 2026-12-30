@@ -1,0 +1,9 @@
+Animal Reference ID: VET-COW-01
+Species: Cattle
+Breed: Jersey Cross
+Document Type: Vaccination & Health Card (Fictional Demo)
+Vaccine Name: FMD Booster
+Last Vaccination Date: 2026-07-12
+Next Due Reminder: 2027-01-12
+Observed Symptom: Slightly reduced fodder intake noted yesterday morning; temperature not measured on site.
+Note: Request licensed veterinarian review before any medication or diagnosis.

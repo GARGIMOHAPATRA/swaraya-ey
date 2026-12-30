@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SWARAYA — Intelligent Multimodal Workflow Assistant</title>
+  <link href="/vendor/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="/vendor/css/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/saarthi.css" />
+</head>
+<body>
+  <!-- Public Landing / Front Page (shown first when logged out) -->
+  <div id="landing-screen" class="landing-wrapper d-none">
+    <div class="ey-beam-fixed"></div>
+    <nav class="navbar navbar-expand-lg navbar-dark landing-nav sticky-top">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#top">
+          <img src="/assets/swaraya-logo.svg" alt="SWARAYA" width="32" height="32" class="rounded-2" />
+          <span><strong class="brand-wordmark">SWARAYA</strong></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#landingNavMenu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="landingNavMenu">
+          <ul class="navbar-nav ms-auto me-3 gap-lg-2 small">
+            <li class="nav-item"><a class="nav-link scroll-link" href="#why-us" data-scroll="#why-us">Why Us</a></li>
+            <li class="nav-item"><a class="nav-link scroll-link" href="#features" data-scroll="#features">Features</a></li>
+            <li class="nav-item"><a class="nav-link scroll-link" href="#how-it-works" data-scroll="#how-it-works">How It Works</a></li>
+            <li class="nav-item"><a class="nav-link scroll-link" href="#domains" data-scroll="#domains">Domains</a></li>
+            <li class="nav-item"><a class="nav-link scroll-link" href="#testimonials" data-scroll="#testimonials">Feedback</a></li>
+            <li class="nav-item"><a class="nav-link scroll-link" href="#faq" data-scroll="#faq">FAQ</a></li>
+            <li class="nav-item"><a class="nav-link scroll-link" href="#contact" data-scroll="#contact">Contact</a></li>
+          </ul>
+          <div class="d-flex gap-2 align-items-center">
+            <button type="button" class="btn btn-sm btn-outline-light btn-open-guide" title="Simple User Manual"><i class="bi bi-question-circle me-1"></i>Guide</button>
+            <button type="button" class="btn btn-sm btn-danger btn-open-mic" title="Voice Assistant (11 Indian Languages)"><i class="bi bi-mic-fill me-1"></i>Mic</button>
+            <button type="button" class="btn btn-sm btn-teal btn-open-cam" title="Camera / Photo Reader"><i class="bi bi-camera-fill me-1"></i>Camera</button>
+            <button class="btn btn-sm btn-outline-light btn-goto-login">Sign In</button>
+            <button class="btn btn-sm btn-ey btn-try-demo"><i class="bi bi-play-circle-fill me-1"></i>Demo</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="top" class="landing-hero">
+      <div class="cursor-spotlight" id="hero-spotlight"></div>
+      <div class="container py-5 position-relative">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <h1 class="display-5 fw-bold text-white mb-3">
+              <span class="line-mask"><span class="line-inner">Smart Field Guidance to</span></span>
+              <span class="line-mask"><span class="line-inner line-delay-2">
+                <span class="word-rotator-wrap"><span id="hero-word-rotator" class="word-rotator">Verify</span></span> Every Task.
+              </span></span>
+            </h1>
+            <p class="lead text-light opacity-75 fs-6 mb-4">
+              Your voice and camera companion for Healthcare, Veterinary, and Agriculture teams.
+              Speak in your own language, snap clear photos, follow simple checklists, and prepare accurate reports for expert review.
+            </p>
+            <div class="d-flex flex-wrap gap-2">
+              <button class="btn btn-ey px-4 py-2 fw-semibold btn-try-demo btn-3d"><i class="bi bi-rocket-takeoff-fill me-1"></i>Try Free Demo</button>
+              <button class="btn btn-outline-light px-4 py-2 btn-goto-login"><i class="bi bi-box-arrow-in-right me-1"></i>Sign In</button>
+              <button class="btn btn-link text-warning text-decoration-none px-2 btn-open-guide"><i class="bi bi-book me-1"></i>How to Use</button>
+            </div>
+            <div class="d-flex flex-wrap gap-3 mt-4 small text-light opacity-75">
+              <span><i class="bi bi-mic-fill text-warning me-1"></i>11 Indian Languages</span>
+              <span><i class="bi bi-camera-fill text-warning me-1"></i>Instant Photo Reader</span>
+              <span><i class="bi bi-shield-check text-warning me-1"></i>Expert Review Ready</span>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="hero-visual-frame">
+              <img src="/assets/domain-healthcare.jpg" alt="SAARTHI AI Frontline Assistant" />
+              <div class="hero-caption-bar">
+                <div class="fw-bold fs-6">One Platform. Three Everyday Domains.</div>
+                <div class="tiny opacity-75">Healthcare &amp; Nursing · Veterinary Care · Plant &amp; Agriculture</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why We Are Doing This -->
+    <section id="why-us" class="py-5 bg-white reveal-on-scroll">
+      <div class="container">
+        <div class="text-center mb-4">
+          <div class="tiny text-uppercase fw-bold text-primary">Why We Are Building This</div>
+          <h2 class="fw-bold text-navy mt-1">Simple Support for Real Frontline Work</h2>
+          <p class="text-muted small mx-auto" style="max-width:640px">
+            Busy workers in clinics, farms, and animal care handle notes, forms, and photos on the move.
+            SAARTHI AI organizes every detail cleanly and highlights anything that needs a second look.
+          </p>
+        </div>
+        <div class="row g-3">
+          <div class="col-md-4"><div class="s-card feature-pop h-100"><i class="bi bi-translate fs-3 text-primary mb-2 d-block"></i><h6 class="fw-bold">Speak in Your Language</h6><p class="small text-muted mb-0">Supports English, Hindi, Bengali, Tamil, Telugu, Marathi, Gujarati, Kannada, Malayalam, Punjabi, and Odia.</p></div></div>
+          <div class="col-md-4"><div class="s-card feature-pop h-100"><i class="bi bi-file-earmark-check fs-3 text-teal mb-2 d-block"></i><h6 class="fw-bold">Clear Checklists &amp; Sources</h6><p class="small text-muted mb-0">Every detail stays connected to its original photo, note, or voice recording so nothing gets lost.</p></div></div>
+          <div class="col-md-4"><div class="s-card feature-pop h-100"><i class="bi bi-shield-check fs-3 text-warning mb-2 d-block"></i><h6 class="fw-bold">Safe Expert Handoff</h6><p class="small text-muted mb-0">Important medical, veterinary, and agricultural decisions are always escalated to qualified experts.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Features -->
+    <section id="features" class="py-5 bg-light border-top border-bottom reveal-on-scroll">
+      <div class="container">
+        <div class="text-center mb-4">
+          <div class="tiny text-uppercase fw-bold text-primary">What You Can Do</div>
+          <h2 class="fw-bold text-navy mt-1">Core Features</h2>
+        </div>
+        <div class="row g-3">
+          <div class="col-md-6 col-lg-4"><div class="s-card feature-pop h-100"><h6 class="fw-bold"><i class="bi bi-mic text-danger me-2"></i>Voice Assistant</h6><p class="small text-muted mb-0">Tap the top Mic button to speak commands or record field notes in 11 Indian languages.</p></div></div>
+          <div class="col-md-6 col-lg-4"><div class="s-card feature-pop h-100"><h6 class="fw-bold"><i class="bi bi-camera text-primary me-2"></i>Camera &amp; Document Reader</h6><p class="small text-muted mb-0">Snap a photo from your phone or upload a form to extract text and catch blurred pictures early.</p></div></div>
+          <div class="col-md-6 col-lg-4"><div class="s-card feature-pop h-100"><h6 class="fw-bold"><i class="bi bi-check2-all text-success me-2"></i>Smart Checks</h6><p class="small text-muted mb-0">Automatically spots missing details and mismatched dates or names across documents.</p></div></div>
+          <div class="col-md-6 col-lg-4"><div class="s-card feature-pop h-100"><h6 class="fw-bold"><i class="bi bi-book text-teal me-2"></i>Approved Guidelines</h6><p class="small text-muted mb-0">Quickly search trusted reference notes separated cleanly for each domain.</p></div></div>
+          <div class="col-md-6 col-lg-4"><div class="s-card feature-pop h-100"><h6 class="fw-bold"><i class="bi bi-lightbulb text-warning me-2"></i>Clear Explanations</h6><p class="small text-muted mb-0">Shows exactly why a task needs attention instead of hiding decisions in a black box.</p></div></div>
+          <div class="col-md-6 col-lg-4"><div class="s-card feature-pop h-100"><h6 class="fw-bold"><i class="bi bi-file-earmark-pdf text-danger me-2"></i>One-Click PDF Report</h6><p class="small text-muted mb-0">Download a neat, ready-to-share quality report for supervisors or reviewers.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="py-5 bg-white">
+      <div class="container">
+        <div class="text-center mb-4">
+          <div class="tiny text-uppercase fw-bold text-primary">Guided Workflow</div>
+          <h2 class="fw-bold text-navy mt-1">How SAARTHI AI Works</h2>
+        </div>
+        <div class="row g-2 text-center mb-4">
+          <div class="col-6 col-md-2"><div class="step-pill card-3d"><strong>1. Capture</strong><div class="tiny text-muted">Voice, Photo, PDF, Note</div></div></div>
+          <div class="col-6 col-md-2"><div class="step-pill card-3d"><strong>2. Extract</strong><div class="tiny text-muted">Whisper + Tesseract OCR</div></div></div>
+          <div class="col-6 col-md-2"><div class="step-pill card-3d"><strong>3. Link Source</strong><div class="tiny text-muted">Line-level provenance</div></div></div>
+          <div class="col-6 col-md-2"><div class="step-pill card-3d"><strong>4. Validate</strong><div class="tiny text-muted">Rules &amp; conflicts</div></div></div>
+          <div class="col-6 col-md-2"><div class="step-pill card-3d"><strong>5. Escalate</strong><div class="tiny text-muted">Authorised reviewer</div></div></div>
+          <div class="col-6 col-md-2"><div class="step-pill card-3d"><strong>6. Report</strong><div class="tiny text-muted">9-section PDF dossier</div></div></div>
+        </div>
+        <div class="row g-4 align-items-center mt-2">
+          <div class="col-lg-7">
+            <div class="visual-3d-frame shadow-sm"><img src="/assets/multimodal-pipeline.svg" alt="Multimodal AI Pipeline" class="img-fluid rounded-3 w-100" /></div>
+          </div>
+          <div class="col-lg-5">
+            <div class="visual-3d-frame shadow-sm"><img src="/assets/voice-ocr-visual.svg" alt="Local Speech and OCR Engine" class="img-fluid rounded-3 w-100" /></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Where It Will Be Implemented (3 Unique Domains) -->
+    <section id="domains" class="py-5 bg-light border-top border-bottom">
+      <div class="container">
+        <div class="text-center mb-4">
+          <div class="tiny text-uppercase fw-bold text-primary">Where It Will Be Implemented</div>
+          <h2 class="fw-bold text-navy mt-1">Three Real-World Domains. One Engine.</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="domain-card">
+              <img src="/assets/domain-healthcare.jpg" alt="Healthcare and Nursing" class="domain-card-img" style="height:175px" />
+              <div class="domain-card-body">
+                <span class="badge-soft badge-info mb-2 align-self-start">Primary EY Workflow</span>
+                <h5 class="fw-bold text-navy">Healthcare &amp; Nursing</h5>
+                <p class="small text-muted flex-grow-1">Medication administration record checks, discharge continuation verification, ward voice handovers, and doctor escalations.</p>
+                <button class="btn btn-sm btn-primary btn-goto-login">Launch Nursing Workspace</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="domain-card">
+              <img src="/assets/domain-veterinary.svg" alt="Veterinary Care" class="domain-card-img" style="height:175px" />
+              <div class="domain-card-body">
+                <span class="badge-soft badge-teal mb-2 align-self-start">Active Domain</span>
+                <h5 class="fw-bold text-navy">Veterinary Care</h5>
+                <p class="small text-muted flex-grow-1">Animal reference ID checks, vaccination/deworming calendar reminders, caretaker observations, and licensed vet escalation.</p>
+                <button class="btn btn-sm btn-primary btn-goto-login">Launch Veterinary Workspace</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="domain-card">
+              <img src="/assets/domain-agriculture.svg" alt="Plant and Agriculture" class="domain-card-img" style="height:175px" />
+              <div class="domain-card-body">
+                <span class="badge-soft badge-pass mb-2 align-self-start">Active Domain</span>
+                <h5 class="fw-bold text-navy">Plant &amp; Agriculture</h5>
+                <p class="small text-muted flex-grow-1">Crop plot verification, daylight leaf photo quality checks, farmer voice observations, and agricultural officer escalation.</p>
+                <button class="btn btn-sm btn-primary btn-goto-login">Launch Agriculture Workspace</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials / Feedback -->
+    <section id="testimonials" class="py-5 bg-white">
+      <div class="container">
+        <div class="text-center mb-4">
+          <div class="tiny text-uppercase fw-bold text-primary">Pilot Scenario Feedback (Illustrative)</div>
+          <h2 class="fw-bold text-navy mt-1">Built Around Frontline Needs</h2>
+        </div>
+        <div class="row g-3">
+          <div class="col-md-4"><div class="s-card h-100"><p class="small fst-italic text-muted">“Flagging a missing discharge continuation instruction before sending the patient home saves critical review time — and never guesses the medicine.”</p><div class="fw-bold small text-navy">Priya Nayak (RN)</div><div class="tiny text-muted">Ward 3B Nursing Demo Persona</div></div></div>
+          <div class="col-md-4"><div class="s-card h-100"><p class="small fst-italic text-muted">“Keeping vaccination reminders separate from ML predictions and escalating clinical notes with original photos makes reviews far clearer.”</p><div class="fw-bold small text-navy">Dr. Kavita Das (Vet)</div><div class="tiny text-muted">Livestock Care Demo Persona</div></div></div>
+          <div class="col-md-4"><div class="s-card h-100"><p class="small fst-italic text-muted">“Checking leaf photo blur right in the field ensures we don't waste an officer's time reviewing unreadable images.”</p><div class="fw-bold small text-navy">Ramesh Swain</div><div class="tiny text-muted">Field Extension Demo Persona</div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-5 bg-light border-top border-bottom">
+      <div class="container" style="max-width:820px">
+        <div class="text-center mb-4">
+          <div class="tiny text-uppercase fw-bold text-primary">FAQ</div>
+          <h2 class="fw-bold text-navy mt-1">Frequently Asked Questions</h2>
+        </div>
+        <div class="accordion" id="faqAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header"><button class="accordion-button small fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">Does SAARTHI AI make medical, veterinary, or safety decisions?</button></h2>
+            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion"><div class="accordion-body small text-muted">No. It enforces a strict Authority Boundary Refusal Guard. It captures evidence, applies deterministic validation rules, highlights uncertainty/conflicts, and escalates professional decisions to qualified human reviewers.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header"><button class="accordion-button collapsed small fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">Do speech recognition and OCR work locally on this laptop?</button></h2>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body small text-muted">Yes. Tesseract OCR 5.4 runs locally for scanned documents and photos after OpenCV blur/lighting checks, and Faster-Whisper (`tiny`, int8 CPU) runs locally for audio analysis alongside live browser dictation (`hi-IN`, `en-IN`, `or-IN`).</div></div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header"><button class="accordion-button collapsed small fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">Can SAARTHI AI adapt to a new organizer-issued task pack?</button></h2>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body small text-muted">Yes. Checklists, required fields, validation rules, escalation policies, and isolated SOP knowledge bases are database-driven via the Universal Task Intelligence Engine.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header"><button class="accordion-button collapsed small fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">How do I start the platform on Windows without opening Notepad?</button></h2>
+            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body small text-muted">Double-click <code>START-SAARTHI.bat</code> in the project folder. It launches MariaDB, FastAPI, and the PHP web server automatically and opens your browser.</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Send Message -->
+    <section id="contact" class="py-5 bg-white">
+      <div class="container" style="max-width:720px">
+        <div class="text-center mb-4">
+          <div class="tiny text-uppercase fw-bold text-primary">Get In Touch</div>
+          <h2 class="fw-bold text-navy mt-1">Send a Message</h2>
+          <p class="small text-muted">Questions about the EY Techathon 7.0 demo or deploying SAARTHI AI? Leave a message below.</p>
+        </div>
+        <div class="s-card">
+          <div id="contact-status" class="alert d-none small py-2"></div>
+          <form id="contact-form">
+            <div class="row g-3">
+              <div class="col-md-6"><label class="form-label small fw-semibold">Your Name</label><input type="text" id="contact-name" class="form-control form-control-sm" required /></div>
+              <div class="col-md-6"><label class="form-label small fw-semibold">Email Address</label><input type="email" id="contact-email" class="form-control form-control-sm" required /></div>
+              <div class="col-12"><label class="form-label small fw-semibold">Message</label><textarea id="contact-msg" class="form-control form-control-sm" rows="3" required placeholder="Tell us about your field workflow or question..."></textarea></div>
+              <div class="col-12 text-end"><button type="submit" class="btn btn-primary btn-sm px-4"><i class="bi bi-send me-1"></i>Send Message</button></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="landing-footer py-4">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 small">
+          <div class="d-flex align-items-center gap-2 text-white">
+            <img src="/assets/swaraya-logo.svg" alt="SWARAYA" width="28" height="28" class="rounded-2" />
+            <span><strong class="brand-wordmark">SWARAYA</strong></span>
+          </div>
+          <div class="d-flex gap-3 text-light opacity-75">
+            <a href="#features" class="text-light text-decoration-none">Features</a>
+            <a href="#domains" class="text-light text-decoration-none">Domains</a>
+            <a href="#faq" class="text-light text-decoration-none">FAQ</a>
+            <a href="#contact" class="text-light text-decoration-none">Contact</a>
+          </div>
+        </div>
+        <div class="tiny text-light opacity-50 mt-2">
+          Prototype uses fictional demonstration records. Does not replace licensed medical, veterinary, agricultural, engineering, legal, or safety professionals.
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Auth Screen (shown when Sign In is clicked) -->
+  <div id="auth-screen" class="auth-wrapper d-none">
+    <div class="auth-card shadow-lg">
+      <div class="auth-brand">
+        <div class="ey-beam"></div>
+        <div class="d-flex align-items-center gap-2 mb-2">
+          <img src="/assets/swaraya-logo.svg" alt="SWARAYA" width="44" height="44" class="rounded-3" />
+          <div>
+            <div class="brand-title brand-wordmark">SWARAYA</div>
+            <div class="brand-sub">Voice · Vision · Verified Workflows</div>
+          </div>
+        </div>
+        <h2 class="auth-headline mt-3">One Intelligence Platform.<br />Multiple Real-World Domains.</h2>
+        <p class="auth-desc">
+          Evidence-first multimodal copilot for frontline workers. Capture speech, images &amp; documents,
+          run deterministic validations, flag uncertainty, and prepare review-ready quality dossiers.
+        </p>
+        <div class="auth-principles mt-4">
+          <div><i class="bi bi-check2-circle"></i> Evidence-linked extraction (zero fabricated values)</div>
+          <div><i class="bi bi-check2-circle"></i> Deterministic rules &amp; contradiction detection</div>
+          <div><i class="bi bi-check2-circle"></i> Authorised human review &amp; escalation boundaries</div>
+          <div><i class="bi bi-check2-circle"></i> Indian-language &amp; noisy-audio quality checks</div>
+        </div>
+      </div>
+      <div class="auth-form-pane">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <ul class="nav nav-pills mb-0" id="authTabs">
+            <li class="nav-item"><button class="nav-link active" data-auth-tab="login">Sign In</button></li>
+            <li class="nav-item"><button class="nav-link" data-auth-tab="register">Register</button></li>
+          </ul>
+          <button type="button" class="btn btn-sm btn-link text-decoration-none px-0" id="btn-back-home"><i class="bi bi-arrow-left"></i> Home</button>
+        </div>
+
+        <div id="auth-error" class="alert alert-danger d-none py-2 small"></div>
+        <div id="auth-success" class="alert alert-success d-none py-2 small"></div>
+
+        <form id="login-form">
+          <div class="mb-3">
+            <label class="form-label small fw-semibold">Work Email</label>
+            <input type="email" id="login-email" class="form-control" placeholder="nurse@saarthi.demo" required />
+          </div>
+          <div class="mb-3">
+            <label class="form-label small fw-semibold">Password</label>
+            <input type="password" id="login-password" class="form-control" placeholder="Enter password" required />
+          </div>
+          <button type="submit" class="btn btn-primary w-100 py-2 fw-semibold">Sign In to Workspace</button>
+        </form>
+
+        <form id="register-form" class="d-none">
+          <div class="mb-3">
+            <label class="form-label small fw-semibold">Full Name</label>
+            <input type="text" id="reg-name" class="form-control" required />
+          </div>
+          <div class="mb-3">
+            <label class="form-label small fw-semibold">Work Email</label>
+            <input type="email" id="reg-email" class="form-control" required />
+          </div>
+          <div class="mb-3">
+            <label class="form-label small fw-semibold">Role</label>
+            <select id="reg-role" class="form-select">
+              <option value="worker">Nurse / Frontline Worker</option>
+              <option value="healthcare">General Healthcare User</option>
+              <option value="agriculture">Agriculture User</option>
+              <option value="veterinary">Veterinary User</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label class="form-label small fw-semibold">Password</label>
+            <input type="password" id="reg-password" class="form-control" minlength="6" required />
+          </div>
+          <button type="submit" class="btn btn-primary w-100 py-2 fw-semibold">Create Account</button>
+        </form>
+
+        <div class="demo-accounts mt-4 pt-3 border-top">
+          <div class="small text-muted fw-semibold mb-2">Quick-fill fictional demo accounts (Password: <code>Saarthi@2026</code>)</div>
+          <div class="d-flex flex-wrap gap-1">
+            <button type="button" class="btn btn-outline-secondary btn-sm demo-fill" data-email="nurse@saarthi.demo">Nurse</button>
+            <button type="button" class="btn btn-outline-secondary btn-sm demo-fill" data-email="doctor@saarthi.demo">Doctor Reviewer</button>
+            <button type="button" class="btn btn-outline-secondary btn-sm demo-fill" data-email="admin@saarthi.demo">Admin</button>
+            <button type="button" class="btn btn-outline-secondary btn-sm demo-fill" data-email="agri@saarthi.demo">Agriculture</button>
+            <button type="button" class="btn btn-outline-secondary btn-sm demo-fill" data-email="vet@saarthi.demo">Veterinary</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main App Shell -->
+  <div id="app-shell" class="app-shell d-none">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="ey-beam-sm"></div>
+        <div class="d-flex align-items-center justify-content-between gap-2">
+          <div class="d-flex align-items-center gap-2 sidebar-home-link" id="sidebar-logo-home" title="Go to Front Page">
+            <img src="/assets/swaraya-logo.svg" alt="SWARAYA" width="32" height="32" class="rounded-2" />
+            <div>
+              <div class="sidebar-title brand-wordmark">SWARAYA</div>
+              <div class="sidebar-sub">← Back to Home</div>
+            </div>
+          </div>
+          <button type="button" class="btn btn-sm btn-outline-light py-0 px-2" id="btn-collapse-sidebar" title="Hide Sidebar"><i class="bi bi-chevron-left"></i></button>
+        </div>
+      </div>
+      <nav class="sidebar-nav" id="sidebar-nav"></nav>
+      <div class="sidebar-footer">
+        <button id="btn-logout" class="btn btn-sm btn-outline-light w-100"><i class="bi bi-box-arrow-right me-1"></i>Sign Out</button>
+      </div>
+    </aside>
+
+    <main class="main-content" id="main-content">
+      <header class="topbar">
+        <div class="d-flex align-items-center gap-2">
+          <button class="btn btn-sm btn-light border" id="btn-toggle-sidebar" title="Show / Hide Menu"><i class="bi bi-layout-sidebar-inset"></i></button>
+          <div>
+            <h1 class="page-title mb-0" id="page-title">Overview Dashboard</h1>
+            <div class="small text-muted d-none d-md-block" id="page-subtitle">Healthcare · Veterinary · Plant &amp; Agriculture</div>
+          </div>
+        </div>
+        <div class="d-flex align-items-center gap-2 flex-wrap justify-content-end">
+          <button type="button" class="btn btn-sm btn-outline-secondary btn-open-guide" title="Simple User Guide"><i class="bi bi-question-circle me-1"></i>Guide</button>
+          <button type="button" class="btn btn-sm btn-danger btn-open-mic" title="Voice Assistant (11 Indian Languages)"><i class="bi bi-mic-fill me-1"></i>Mic</button>
+          <button type="button" class="btn btn-sm btn-teal btn-open-cam" title="Camera / Photo Reader"><i class="bi bi-camera-fill me-1"></i>Camera</button>
+          <button class="btn btn-sm btn-primary" id="btn-new-task-top"><i class="bi bi-plus-lg me-1"></i>New Task</button>
+          <div class="dropdown">
+            <button class="user-avatar-btn" type="button" data-bs-toggle="dropdown" aria-expanded="false" id="user-avatar-btn" title="Account Profile">U</button>
+            <ul class="dropdown-menu dropdown-menu-end shadow-sm small">
+              <li class="px-3 py-2 border-bottom">
+                <div class="fw-bold text-navy" id="user-display-name">-</div>
+                <div class="tiny text-muted" id="user-display-role">-</div>
+              </li>
+              <li><button class="dropdown-item" type="button" id="menu-go-home"><i class="bi bi-house me-2"></i>Front Page</button></li>
+              <li><button class="dropdown-item btn-open-guide" type="button"><i class="bi bi-question-circle me-2"></i>User Manual</button></li>
+              <li><hr class="dropdown-divider my-1"></li>
+              <li><button class="dropdown-item text-danger" type="button" id="menu-signout"><i class="bi bi-box-arrow-right me-2"></i>Sign Out</button></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+
+      <div class="content-body" id="view-root"></div>
+    </main>
+  </div>
+
+  <!-- Toast container -->
+  <div id="toast-container" class="toast-container position-fixed bottom-0 end-0 p-3"></div>
+
+  <!-- Reusable Modal -->
+  <div class="modal fade" id="appModal" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="appModalTitle">Details</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body" id="appModalBody"></div>
+        <div class="modal-footer" id="appModalFooter">
+          <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/vendor/js/bootstrap.bundle.min.js"></script>
+  <script src="/vendor/js/chart.umd.min.js"></script>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

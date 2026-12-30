@@ -1,0 +1,7 @@
+Plot Reference: CROP-OD-01
+Crop Name: Paddy (Rice)
+Growth Stage: Tillering
+Observation Date: 2026-12-28
+Location: Cuttack District (Fictional Demo)
+Visible Symptom: Mild yellowing on lower leaf margins near the bund area.
+Note: No chemical pesticide recommended by AI. Escalate to Agricultural Officer for confirmed diagnosis and treatment guidance.

@@ -1,0 +1,11 @@
+Patient Reference: PT-DEMO-104
+Document Type: Prescription Order (Fictional Demo)
+Prescription Date: 2026-12-20
+Medication Name: Amoxicillin DemoTab
+Dosage: 500 mg
+Route: Oral
+Frequency: Twice daily
+Course Duration: 7 days
+Course End Date: 2026-12-26
+Prescriber: Dr. Vikram Mehta (Demo)
+Note: Review on day 7. No post-course discharge continuation instruction written on this sheet.

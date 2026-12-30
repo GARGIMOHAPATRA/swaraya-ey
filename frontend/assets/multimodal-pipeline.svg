@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" role="img" aria-label="Multimodal AI Pipeline Architecture">
+  <defs>
+    <linearGradient id="bgp" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E1A2B"/>
+      <stop offset="100%" stop-color="#1A3352"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFE600"/>
+      <stop offset="100%" stop-color="#16A6A0"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="300" rx="18" fill="url(#bgp)"/>
+  <rect x="0" y="0" width="920" height="5" fill="url(#acc)"/>
+  <!-- Node 1: Voice -->
+  <g transform="translate(36,76)">
+    <rect width="150" height="148" rx="14" fill="#14243A" stroke="#315EAB" stroke-width="2"/>
+    <circle cx="75" cy="52" r="24" fill="#315EAB" opacity="0.25"/>
+    <rect x="67" y="34" width="16" height="28" rx="8" fill="#FFE600"/>
+    <path d="M59 54 A16 16 0 0 0 91 54 M75 70 V80" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <text x="75" y="106" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI,Arial" font-size="13" font-weight="700">Voice Input</text>
+    <text x="75" y="126" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI,Arial" font-size="11">Faster-Whisper</text>
+  </g>
+  <path d="M196 150 H226" stroke="#16A6A0" stroke-width="3" stroke-dasharray="6 4"/>
+  <!-- Node 2: Vision / OCR -->
+  <g transform="translate(234,76)">
+    <rect width="150" height="148" rx="14" fill="#14243A" stroke="#16A6A0" stroke-width="2"/>
+    <circle cx="75" cy="52" r="24" fill="#16A6A0" opacity="0.25"/>
+    <rect x="54" y="36" width="42" height="32" rx="6" fill="none" stroke="#16A6A0" stroke-width="3"/>
+    <circle cx="75" cy="52" r="8" fill="#FFE600"/>
+    <text x="75" y="106" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI,Arial" font-size="13" font-weight="700">Vision &amp; OCR</text>
+    <text x="75" y="126" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI,Arial" font-size="11">OpenCV + Tesseract</text>
+  </g>
+  <path d="M394 150 H424" stroke="#16A6A0" stroke-width="3" stroke-dasharray="6 4"/>
+  <!-- Node 3: Validation Engine -->
+  <g transform="translate(432,76)">
+    <rect width="150" height="148" rx="14" fill="#14243A" stroke="#FFE600" stroke-width="2"/>
+    <circle cx="75" cy="52" r="24" fill="#FFE600" opacity="0.18"/>
+    <path d="M62 52 L71 61 L89 42" stroke="#FFE600" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="75" y="106" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI,Arial" font-size="13" font-weight="700">Rules &amp; RAG</text>
+    <text x="75" y="126" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI,Arial" font-size="11">Conflicts &amp; SOPs</text>
+  </g>
+  <path d="M592 150 H622" stroke="#FFE600" stroke-width="3" stroke-dasharray="6 4"/>
+  <!-- Node 4: Escalate & PDF -->
+  <g transform="translate(630,76)">
+    <rect width="254" height="148" rx="14" fill="#14243A" stroke="#16A6A0" stroke-width="2"/>
+    <rect x="28" y="34" width="60" height="76" rx="8" fill="#FFFFFF" opacity="0.95"/>
+    <rect x="38" y="48" width="40" height="6" rx="3" fill="#315EAB"/>
+    <rect x="38" y="62" width="32" height="5" rx="2.5" fill="#94A3B8"/>
+    <rect x="38" y="74" width="38" height="5" rx="2.5" fill="#94A3B8"/>
+    <rect x="38" y="88" width="24" height="8" rx="3" fill="#16A6A0"/>
+    <text x="168" y="62" text-anchor="middle" fill="#FFE600" font-family="Segoe UI,Arial" font-size="13" font-weight="700">Human Review</text>
+    <text x="168" y="84" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI,Arial" font-size="12">&amp; PDF Dossier</text>
+    <text x="168" y="106" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI,Arial" font-size="10.5">100% Evidence-Linked</text>
+  </g>
+</svg>

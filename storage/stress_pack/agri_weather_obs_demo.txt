@@ -1,0 +1,6 @@
+Plot Reference: CROP-OD-01
+Crop Name: Paddy (Rice)
+Growth Stage: Tillering
+Observation Date: 2026-12-28
+Visible Symptom: Yellowing along outer leaf tips after two cloudy days and standing water.
+Weather Note: Humid, light drizzle reported.

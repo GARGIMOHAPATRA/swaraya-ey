@@ -1,0 +1,9 @@
+Patient Reference: PT-DEMO-104
+Document Type: Medication Administration Record (CONTRADICTORY STRESS TEST)
+Medication Name: Azithromycin DemoCap
+Dosage: 250 mg
+Route: Oral
+Frequency: Once daily
+Last Administered Date: 2026-12-18
+Planned Discharge Date: 2026-12-27
+Observation Note: Conflicting medicine name and date earlier than prescription date 2026-12-20.

@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+storage/evidence/*
+!storage/evidence/.gitkeep
+storage/reports/*
+!storage/reports/.gitkeep
+storage/temporary/*
+!storage/temporary/.gitkeep
+*.log
+*.zip
+node_modules/
+.DS_Store
+Thumbs.db

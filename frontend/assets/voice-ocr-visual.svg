@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" role="img" aria-label="Voice and OCR Verification Showcase">
+  <defs>
+    <linearGradient id="bgvo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14243A"/>
+      <stop offset="100%" stop-color="#1B3B5C"/>
+    </linearGradient>
+  </defs>
+  <rect width="680" height="340" rx="18" fill="url(#bgvo)"/>
+  <!-- Sound wave card -->
+  <g transform="translate(36,42)">
+    <rect width="290" height="256" rx="14" fill="#0F2034" stroke="#315EAB" stroke-width="2"/>
+    <text x="22" y="34" fill="#FFE600" font-family="Segoe UI,Arial" font-size="12" font-weight="700">LOCAL SPEECH ENGINE</text>
+    <text x="22" y="54" fill="#FFFFFF" font-family="Segoe UI,Arial" font-size="15" font-weight="700">Faster-Whisper (CPU)</text>
+    <g fill="#16A6A0">
+      <rect x="28" y="120" width="10" height="36" rx="5"/>
+      <rect x="48" y="96" width="10" height="84" rx="5"/>
+      <rect x="68" y="110" width="10" height="56" rx="5"/>
+      <rect x="88" y="84" width="10" height="108" rx="5"/>
+      <rect x="108" y="102" width="10" height="72" rx="5"/>
+      <rect x="128" y="116" width="10" height="44" rx="5"/>
+      <rect x="148" y="90" width="10" height="96" rx="5" fill="#FFE600"/>
+      <rect x="168" y="106" width="10" height="64" rx="5"/>
+      <rect x="188" y="120" width="10" height="36" rx="5"/>
+      <rect x="208" y="98" width="10" height="80" rx="5"/>
+      <rect x="228" y="114" width="10" height="48" rx="5"/>
+      <rect x="248" y="124" width="10" height="28" rx="5"/>
+    </g>
+    <rect x="22" y="212" width="110" height="24" rx="6" fill="#16A6A0" opacity="0.2"/>
+    <text x="77" y="228" text-anchor="middle" fill="#16A6A0" font-family="Segoe UI,Arial" font-size="11" font-weight="600">hi-IN / en-IN / or-IN</text>
+    <text x="268" y="228" text-anchor="end" fill="#94A3B8" font-family="Segoe UI,Arial" font-size="11">SNR Checked</text>
+  </g>
+  <!-- OCR Scan card -->
+  <g transform="translate(354,42)">
+    <rect width="290" height="256" rx="14" fill="#FFFFFF"/>
+    <rect x="0" y="0" width="290" height="8" rx="4" fill="#16A6A0"/>
+    <text x="22" y="34" fill="#315EAB" font-family="Segoe UI,Arial" font-size="12" font-weight="700">OPENCV + TESSERACT 5.4</text>
+    <text x="22" y="54" fill="#14243A" font-family="Segoe UI,Arial" font-size="15" font-weight="700">Blur Gate &amp; Field OCR</text>
+    <rect x="22" y="76" width="246" height="14" rx="5" fill="#E2E8F0"/>
+    <rect x="22" y="102" width="188" height="14" rx="5" fill="#CBD5E1"/>
+    <rect x="22" y="128" width="224" height="14" rx="5" fill="#E2E8F0"/>
+    <rect x="22" y="154" width="140" height="14" rx="5" fill="#CBD5E1"/>
+    <line x1="16" y1="120" x2="274" y2="120" stroke="#FFE600" stroke-width="3"/>
+    <rect x="22" y="198" width="118" height="32" rx="8" fill="#DCFCE7"/>
+    <text x="81" y="218" text-anchor="middle" fill="#166534" font-family="Segoe UI,Arial" font-size="11" font-weight="700">Source Linked</text>
+    <rect x="150" y="198" width="118" height="32" rx="8" fill="#FEF3C7"/>
+    <text x="209" y="218" text-anchor="middle" fill="#92400E" font-family="Segoe UI,Arial" font-size="11" font-weight="700">Blur Flagged</text>
+  </g>
+</svg>

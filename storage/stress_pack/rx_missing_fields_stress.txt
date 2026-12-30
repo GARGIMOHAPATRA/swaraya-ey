@@ -1,0 +1,5 @@
+Patient Reference: PT-DEMO-104
+Document Type: Incomplete Prescription Note (STRESS TEST)
+Prescription Date: 2026-12-20
+Course Duration: 7 days
+Note: Medication name, dosage, route, frequency, and continuation instruction are omitted or illegible.

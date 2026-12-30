@@ -1,0 +1,10 @@
+Patient Reference: PT-DEMO-104
+Document Type: Medication Administration Record (MAR) (Fictional Demo)
+Medication Name: Amoxicillin DemoTab
+Dosage: 500 mg
+Route: Oral
+Frequency: Twice daily
+Last Administered Date: 2026-12-26
+Planned Discharge Date: 2026-12-27
+Recorded Status: Course doses 1-14 documented as administered.
+Observation Note: Patient scheduled for discharge Sunday 2026-12-27. Continuation or stop instruction not found in available records.

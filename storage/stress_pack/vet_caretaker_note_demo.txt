@@ -1,0 +1,6 @@
+Animal Reference ID: VET-COW-01
+Document Type: Caretaker Field Note (Fictional Demo)
+Species: Cattle
+Vaccine Name: FMD Booster
+Last Vaccination Date: 2026-07-12
+Observed Symptom: Normal water intake, slight drop in milk yield reported.
